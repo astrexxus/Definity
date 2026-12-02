@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --bg-canvas: #121214;
+    --bg-card: #16161B;
+    --bg-elevated: #18181C;
+    --accent-sky: #7DD3FC;
+    --accent-pale: #BAE6FD;
+    --text-primary: #E6EDF5;
+    --text-muted: #94A3B8;
+    --border-hairline: rgba(148, 163, 184, 0.14);
+  }
+
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Optical compensation for light type on dark surfaces */
+  body {
+    letter-spacing: 0.005em;
+  }
+}
+
+.font-typewriter {
+  font-family: 'Courier Prime', 'Courier New', Courier, monospace;
+}
+
+.font-mono-ui {
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: max(0px, env(safe-area-inset-top));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

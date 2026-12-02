@@ -1,0 +1,6 @@
+{
+  "name": "Definity — AI Dictionary & Concept Builder",
+  "description": "A beginner-friendly AI dictionary and personal concept library with four zoom-out depth levels up to a 36,000-foot architecture view.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
